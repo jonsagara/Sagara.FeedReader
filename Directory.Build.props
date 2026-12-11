@@ -18,7 +18,7 @@
 		-->
 		<VersionPrefix>5.0.0</VersionPrefix>
 		<PrereleaseLabel>preview</PrereleaseLabel>
-		<PreviewNumber>1</PreviewNumber>
+		<PreviewNumber>2</PreviewNumber>
 		
 		<!-- NuGet -->
 		<Authors>Armin Reiter; Jon Sagara</Authors>
